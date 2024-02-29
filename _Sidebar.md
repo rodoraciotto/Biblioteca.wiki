@@ -3,7 +3,7 @@
 ***
  * [Home | Caso de Uso](https://github.com/rodoraciotto/Biblioteca/wiki/Home)
 ***
- * [Especificação | Consultar Livro]()
+ * [Especificação | Consultar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Consultar-Livro)
  * [Especificação | Devolução de livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Devolver-Livro)
  * [Especificação | Editar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%7C-Editar-Livro)
  * [Especificação | Empréstimo](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Empr%C3%A9stimo)

@@ -3,8 +3,8 @@ RA: 22.221.034-6
 ***
 | CSU 002 | Pagamento de Multa |
 | :---: | :---: |
-| Atores | Aluno/Bibliotecário/Adquirinte |
-| Sumário | Após o período do aluguel ter encerrado, o aluno que realizou o empréstivo deverá ir até a biblioteca e fazer a devolução do livro |
+| Atores | Aluno/Bibliotecário/Adquirente |
+| Sumário | Caso o aluno tenha extrapolado o prazo de devolução, ele deverá pagar uma multa na devolução do livro. |
 | Pré-Condições | O Aluno deve ter alugado um livro |
 | Pós-Condições | O Empréstimo é finalizado |
 

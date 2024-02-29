@@ -5,27 +5,26 @@ RA: 22.221.034-6
 | :---: | :---: |
 | Atores | Aluno/Bibliotecário/Adquirente |
 | Sumário | Caso o aluno tenha extrapolado o prazo de devolução, ele deverá pagar uma multa na devolução do livro. |
-| Pré-Condições | O Aluno deve ter alugado um livro |
-| Pós-Condições | O Empréstimo é finalizado |
+| Pré-Condições | O Aluno deve ter devolvido um livro fora do prazo e ter uma multa pendente |
+| Pós-Condições | A multa é paga e registrada no sistema |
 
 ## Fluxo Principal
 <PRE>
-1. O Aluno se direciona até a biblioteca para devolver o livro
-2. A Bibliotecária recebe o livro devolvido e verifica no sistema se a devolução está dentro do prazo.
-3. Se a devolução estiver dentro do prazo:
- 3.1 A Bibliotecária registra a devolução no sistema.
- 3.2 O sistema atualiza o status do livro para disponível.
- 3.3 O sistema encerra o empréstimo.
- 3.4 A Bibliotecária confirma a finalização do empréstimo.
-4. Fim do caso de uso
-
+1. Após a devolução do livro fora do prazo, a Bibliotecária registra a multa no sistema.
+2. A Bibliotecária informa ao Aluno sobre a multa a ser paga.
+3. O Aluno decide efetuar o pagamento da multa na biblioteca.
+4. O Aluno realiza o pagamento da multa na biblioteca.
+5. A Bibliotecária registra o pagamento da multa no sistema.
+6. Fim do caso de uso.
 </PRE>
+
 ## Fluxo Alternativo 
 <PRE>
-2a. Se a devolução estiver fora do prazo:
-1. A Bibliotecária registra a devolução no sistema.
-2. A Bibliotecária calcula e registra a multa, se aplicável.
-3. O sistema atualiza o status do livro para disponível.
-4. O sistema encerra o empréstimo.
-5. A Bibliotecária informa ao aluno sobre a multa e confirma a finalização do empréstimo.
+3b. Se o Aluno decide que irá efetuar o pagamento da multa online:
+1. O Aluno solicita informações sobre como efetuar o pagamento online.
+2. A Bibliotecária fornece ao Aluno as instruções necessárias para efetuar o pagamento online.
+3. O Aluno realiza o pagamento da multa online.
+4. O Aluno informa à Bibliotecária que o pagamento foi realizado.
+5. A Bibliotecária confirma o recebimento do pagamento no sistema.
+6. Fim do caso de uso.
 </PRE>

@@ -22,11 +22,10 @@ RA: 22.221.034-6
 </PRE>
 ## Fluxo Alternativo 
 <PRE>
-
-</PRE>
-
-
-## Fluxo de Exceção
-<PRE>
-
+2a. Se a devolução estiver fora do prazo:
+1. A Bibliotecária registra a devolução no sistema.
+2. A Bibliotecária calcula e registra a multa, se aplicável.
+3. O sistema atualiza o status do livro para disponível.
+4. O sistema encerra o empréstimo.
+5. A Bibliotecária informa ao aluno sobre a multa e confirma a finalização do empréstimo.
 </PRE>

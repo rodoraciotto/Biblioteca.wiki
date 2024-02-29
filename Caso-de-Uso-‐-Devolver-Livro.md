@@ -10,19 +10,24 @@ RA: 22.221.034-6
 
 ## Fluxo Principal
 <PRE>
-1. O Aluno deverá se direcionar até a biblioteca
-2. A Bibliotecária irá verificar no sistema se a devolução está dentro do prazo.
-3. Com a Devolução dentro do prazo o empréstimo é encerrado.
+1. O Aluno se direciona até a biblioteca para devolver o livro
+2. A Bibliotecária recebe o livro devolvido e verifica no sistema se a devolução está dentro do prazo.
+3. Se a devolução estiver dentro do prazo:
+ 3.1 A Bibliotecária registra a devolução no sistema.
+ 3.2 O sistema atualiza o status do livro para disponível.
+ 3.3 O sistema encerra o empréstimo.
+ 3.4 A Bibliotecária confirma a finalização do empréstimo.
 4. Fim do caso de uso
-
 </PRE>
+
 ## Fluxo Alternativo 
 <PRE>
-
+2a. Se a devolução estiver fora do prazo:
+1. A Bibliotecária registra a devolução no sistema.
+2. A Bibliotecária calcula e registra a multa, se aplicável.
+3. O sistema atualiza o status do livro para disponível.
+4. O sistema encerra o empréstimo.
+5. A Bibliotecária informa ao aluno sobre a multa e confirma a finalização do empréstimo.
 </PRE>
 
 
-## Fluxo de Exceção
-<PRE>
-
-</PRE>

@@ -28,3 +28,13 @@ RA: 22.221.034-6
 5. A Bibliotecária confirma o recebimento do pagamento no sistema.
 6. Fim do caso de uso.
 </PRE>
+
+## Fluxo Alternativo 2
+<PRE>
+3c. Caso o aluno decida não pagar a multa.
+4. A Bibliotecária informa ao Aluno sobre as consequências de não pagar a multa, incluindo a impossibilidade de realizar novos empréstimos na biblioteca até que a multa seja quitada.
+5. O Aluno confirma a compreensão das consequências.
+6. A Bibliotecária registra a não quitação da multa no sistema.
+7. O sistema bloqueia o cadastro do Aluno para novos empréstimos até que a multa seja paga.
+8. Fim do caso de uso.
+</PRE>

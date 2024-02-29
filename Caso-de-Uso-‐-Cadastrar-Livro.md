@@ -1,7 +1,7 @@
 Aluno: Pedro Lucas Adorno
 RA: 22.221.017-1
 ***
-| CSU 00? | Cadastrar Livro |
+|  | Cadastrar Livro |
 | :---: | :---: |
 | Atores | Bibliotecário |
 | Sumário | Cadastra um novo livro no sistema da Biblioteca. |

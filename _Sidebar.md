@@ -6,7 +6,7 @@
  * [Especificação | Consultar Livro]()
  * [Especificação | Devolução de livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Devolver-Livro)
  * [Especificação | Editar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%7C-Editar-Livro)
- * [Especificação | Empréstimo]()
+ * [Especificação | Empréstimo](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Empr%C3%A9stimo)
  * [Especificação | Excluir Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%7C-Excluir-Livro)
  * [Especificação | Pagamento de multa](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Pagamento-de-Multa)
  * [Especificação | Cadastrar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Cadastrar-Livro)

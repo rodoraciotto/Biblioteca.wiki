@@ -1,7 +1,7 @@
 Aluno: Pedro Lucas Adorno
 RA: 22.221.017-1
 ***
-| CSU 00? | Renovar Empréstimo |
+| | Renovar Empréstimo |
 | :---: | :---: |
 | Atores | Aluno |
 | Sumário | Renovação do empréstimo efetuado pelo Aluno anteriormente. |

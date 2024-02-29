@@ -1,6 +1,8 @@
 Biblioteca
 
 ***
+ * [Home | Caso de Uso](https://github.com/rodoraciotto/Biblioteca/wiki/Home)
+***
  * [Especificação | Devolução de livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Devolver-Livro)
  * [Especificação | Excluir Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%7C-Excluir-Livro)
  * [Especificação | Editar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%7C-Editar-Livro)

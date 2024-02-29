@@ -20,7 +20,7 @@ RA: 22.221.034-6
 4. Fim do caso de uso
 </PRE>
 
-## Fluxo Alternativo 1
+## Fluxo Alternativo 
 <PRE>
 2a. Se a devolução estiver fora do prazo:
 1. A Bibliotecária registra a devolução no sistema.
@@ -30,11 +30,3 @@ RA: 22.221.034-6
 5. A Bibliotecária informa ao aluno sobre a multa e confirma a finalização do empréstimo.
 </PRE>
 
-## Fluxo Alternativo 2
-<PRE>
-1. A Bibliotecária informa ao Aluno sobre as consequências de não pagar a multa, incluindo a impossibilidade de realizar novos empréstimos na biblioteca até que a multa seja quitada.
-2. O Aluno confirma a compreensão das consequências.
-3. A Bibliotecária registra a não quitação da multa no sistema.
-4. O sistema bloqueia o cadastro do Aluno para novos empréstimos até que a multa seja paga.
-5. Fim do caso de uso.
-</PRE>

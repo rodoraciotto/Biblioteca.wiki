@@ -13,4 +13,4 @@
  * [Especificação | Cadastrar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Cadastrar-Livro)
  * [Especificação | Renovar Empréstimo](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Renovar-Emprestimo)
 ***
- * [Diagrama de Classe]()
+ * [Diagrama de Classe](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Classe)

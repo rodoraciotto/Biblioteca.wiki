@@ -14,3 +14,6 @@
  * [Especificação | Renovar Empréstimo](https://github.com/rodoraciotto/Biblioteca/wiki/Caso-de-Uso-%E2%80%90-Renovar-Emprestimo)
 ***
  * [Diagrama de Classe](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Classe)
+ * [Diagrama de Sequência | Cadastrar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Cadastrar-Livro)
+
+ * [Diagrama de Sequência | Renovar Empréstimo](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Renovar-Empr%C3%A9stimo)

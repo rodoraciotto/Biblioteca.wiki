@@ -16,4 +16,7 @@
  * [Diagrama de Classe](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Classe)
 
  * [Diagrama de Sequência | Cadastrar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Cadastrar-Livro)
+ * [Diagrama de Sequência | Editar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Editar-Livro)
+ * [Diagrama de Sequência | Excluir Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Excluir-Livro)
  * [Diagrama de Sequência | Renovar Empréstimo](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Renovar-Empr%C3%A9stimo)
+ 

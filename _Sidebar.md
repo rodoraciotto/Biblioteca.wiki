@@ -21,3 +21,5 @@
  * [Diagrama de Sequência | Renovar Empréstimo](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Renovar-Empr%C3%A9stimo)
  * [Diagrama de Sequência | Devolver Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Devolver-Livro)
  * [Diagrama de Sequência | Pagamento de multa](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Pagar-Multa)
+ * [Diagrama de Sequência | Emprestimo](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Emprestimo)
+ * [Diagrama de Sequência | Consultar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Emprestimo)

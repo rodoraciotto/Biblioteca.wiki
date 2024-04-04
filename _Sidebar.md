@@ -25,4 +25,4 @@
  * [Diagrama de Sequência | Consultar Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Sequ%C3%AAncia-%E2%80%90-Consultar-Livro)
 ***
  * [Diagrama de Estado | Aluno](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Estados-%E2%80%90-Aluno)
- * [Diagrama de Estado | Pagamento de Multa](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Estados-%E2%80%90-Adquirente)
+ * [Diagrama de Estado | Adquirente](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Estados-%E2%80%90-Adquirente)

@@ -26,3 +26,5 @@
 ***
  * [Diagrama de Estado | Aluno](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Estados-%E2%80%90-Aluno)
  * [Diagrama de Estado | Adquirente](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Estados-%E2%80%90-Adquirente)
+ * [Diagrama de Estado | Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Estados-%E2%80%90-Livro)
+ * [Diagrama de Estado | Exemplar](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Estados-%E2%80%90-Exemplar)

@@ -1,1 +1,1 @@
-![](https://github.com/rodoraciotto/Biblioteca/blob/main/EstadosPagMulta.png)
+![](https://github.com/rodoraciotto/Biblioteca/blob/main/DiagramaEstados/EstadosPagMulta.png)

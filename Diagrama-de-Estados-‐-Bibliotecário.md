@@ -1,0 +1,1 @@
+![](https://github.com/rodoraciotto/Biblioteca/blob/main/DiagramaEstados/EstadoBiblio.jpeg)

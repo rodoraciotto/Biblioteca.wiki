@@ -33,3 +33,5 @@
  * [Diagrama de Estado | Multa](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Estados-%E2%80%90-Multa)
 ***
  * [Diagrama de Atividade | Pagamento de Multa](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Atividades-%E2%80%90-Pagamento-de-multa)
+ * [Diagrama de Atividade | Empréstimo](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Ativiade-%E2%80%90-Emprestimo)
+ * [Diagrama de Atividade | Devolver Livro](https://github.com/rodoraciotto/Biblioteca/wiki/Diagrama-de-Ativiade-%E2%80%90-Devolver-Livro)
